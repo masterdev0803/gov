@@ -1,0 +1,1 @@
+export const DefaultSummaryPrompt = "Summarize the following government solicitation in 5 sentences or fewer.Focus on the scope of work, eligibility requirements, contract value (if listed), due date, and agency issuing the RFP.Exclude generic boilerplate or disclaimers.The result should be plain text only — no labels, markdown, or explanations.Here's the text to summarize"

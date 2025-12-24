@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "saved_opportunities",
+  "info": {
+    "singularName": "saved-opportunity",
+    "pluralName": "saved-opportunities",
+    "displayName": "SavedOpportunity",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "solicitation_number": {
+      "type": "string",
+      "unique": true
+    },
+    "due_date": {
+      "type": "string"
+    },
+    "last_updated": {
+      "type": "string"
+    }
+  }
+}

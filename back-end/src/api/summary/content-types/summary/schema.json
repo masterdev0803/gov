@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "summaries",
+  "info": {
+    "singularName": "summary",
+    "pluralName": "summaries",
+    "displayName": "Summary"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "notice_id": {
+      "type": "string",
+      "unique": true,
+      "required": true
+    },
+    "summary": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "new_alerts",
+  "info": {
+    "singularName": "new-alert",
+    "pluralName": "new-alerts",
+    "displayName": "NewAlert",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "read": {
+      "type": "boolean"
+    },
+    "user_id": {
+      "type": "integer"
+    },
+    "schedule_alert_id": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "text"
+    },
+    "solicitation_number": {
+      "type": "text"
+    },
+    "type": {
+      "type": "text"
+    },
+    "posted_date": {
+      "type": "text"
+    },
+    "response_deadline": {
+      "type": "string"
+    },
+    "archive_date": {
+      "type": "string"
+    }
+  }
+}

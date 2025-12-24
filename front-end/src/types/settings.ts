@@ -1,0 +1,1 @@
+export type DashboardNavColor = "blend_in" | "discrete" | "evident"

@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "system_configs",
+  "info": {
+    "singularName": "system-config",
+    "pluralName": "system-configs",
+    "displayName": "SystemConfig",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "summary_prompt": {
+      "type": "text"
+    },
+    "awarded_contract_summary_prompt": {
+      "type": "text"
+    }
+  }
+}

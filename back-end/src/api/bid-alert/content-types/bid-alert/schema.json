@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bid_alerts",
+  "info": {
+    "singularName": "bid-alert",
+    "pluralName": "bid-alerts",
+    "displayName": "BidAlert",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "search_query": {
+      "type": "text"
+    },
+    "frequency": {
+      "type": "text"
+    },
+    "notice_types": {
+      "type": "text"
+    },
+    "active": {
+      "type": "boolean"
+    },
+    "user_id": {
+      "type": "integer"
+    }
+  }
+}

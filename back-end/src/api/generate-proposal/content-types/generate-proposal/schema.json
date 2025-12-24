@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "generate_proposals",
+  "info": {
+    "singularName": "generate-proposal",
+    "pluralName": "generate-proposals",
+    "displayName": "GenerateProposal",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "country": {
+      "type": "string"
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "avatar_id": {
+      "type": "biginteger"
+    },
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

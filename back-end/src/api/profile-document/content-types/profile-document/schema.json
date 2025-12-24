@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "profile_documents",
+  "info": {
+    "singularName": "profile-document",
+    "pluralName": "profile-documents",
+    "displayName": "ProfileDocuments",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "file_name": {
+      "type": "string"
+    },
+    "file_type": {
+      "type": "string"
+    },
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "document_type": {
+      "type": "string"
+    },
+    "file_size": {
+      "type": "decimal"
+    },
+    "file_id": {
+      "type": "biginteger"
+    }
+  }
+}
